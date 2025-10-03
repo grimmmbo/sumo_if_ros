@@ -4,9 +4,9 @@ libgl2ps-dev
 libfox-1.6-0
 libfox-1.6-dev
 libgdal-dev
-libgdal34t64
+libgdal30
 libproj-dev
-libproj25
+libproj22
 
 ## Requires sumo ppa: ppa:sumo/stable
 sumo 
